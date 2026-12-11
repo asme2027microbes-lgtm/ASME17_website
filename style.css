@@ -273,3 +273,6 @@ tr.key td:last-child { font-weight: 700; color: var(--coral-600); }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .date-list li { flex-direction: column; align-items: flex-start; gap: 2px; }
 }
+
+/* Speaker photo image */
+img.photo { width: 110px; height: 110px; margin: 0 auto 14px; border-radius: 50%; object-fit: cover; background: none; }
